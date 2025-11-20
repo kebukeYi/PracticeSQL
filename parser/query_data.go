@@ -2,7 +2,7 @@ package parser
 
 //QueryData 用来描述select语句的操作信息;
 import (
-	"github.com/kebukeYi/TrainSQL/query"
+	"github.com/kebukeYi/PracticeSQL/query"
 )
 
 type QueryData struct {

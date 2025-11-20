@@ -1,7 +1,7 @@
 package parser
 
 import (
-	"github.com/kebukeYi/TrainSQL/query"
+	"github.com/kebukeYi/PracticeSQL/query"
 )
 
 type InsertData struct {

@@ -2,9 +2,9 @@ package metadata_manager
 
 //索引管理器需要使用到后面才讲到的SQL查询和索引算法知识，所以先放一放
 import (
-	"github.com/kebukeYi/TrainSQL/query"
-	rm "github.com/kebukeYi/TrainSQL/record_manager"
-	"github.com/kebukeYi/TrainSQL/tx"
+	"github.com/kebukeYi/PracticeSQL/query"
+	rm "github.com/kebukeYi/PracticeSQL/record_manager"
+	"github.com/kebukeYi/PracticeSQL/tx"
 )
 
 type IndexManager struct {

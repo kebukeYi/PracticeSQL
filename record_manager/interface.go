@@ -1,7 +1,7 @@
 package record_manager
 
 import (
-	fm "github.com/kebukeYi/TrainSQL/file_manager"
+	fm "github.com/kebukeYi/PracticeSQL/file_manager"
 )
 
 type SchemaInterface interface {

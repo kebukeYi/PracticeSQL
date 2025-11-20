@@ -2,13 +2,13 @@ package parser
 
 import (
 	"fmt"
-	bmg "github.com/kebukeYi/TrainSQL/buffer_manager"
-	fm "github.com/kebukeYi/TrainSQL/file_manager"
-	lm "github.com/kebukeYi/TrainSQL/log_manager"
-	"github.com/kebukeYi/TrainSQL/query"
-	rm "github.com/kebukeYi/TrainSQL/record_manager"
-	"github.com/kebukeYi/TrainSQL/tx"
-	"github.com/kebukeYi/TrainSQL/util"
+	bmg "github.com/kebukeYi/PracticeSQL/buffer_manager"
+	fm "github.com/kebukeYi/PracticeSQL/file_manager"
+	lm "github.com/kebukeYi/PracticeSQL/log_manager"
+	"github.com/kebukeYi/PracticeSQL/query"
+	rm "github.com/kebukeYi/PracticeSQL/record_manager"
+	"github.com/kebukeYi/PracticeSQL/tx"
+	"github.com/kebukeYi/PracticeSQL/util"
 	"testing"
 )
 

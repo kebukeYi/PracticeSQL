@@ -1,7 +1,7 @@
 package query
 
 import (
-	"github.com/kebukeYi/TrainSQL/record_manager"
+	"github.com/kebukeYi/PracticeSQL/record_manager"
 )
 
 type UpdateScanWrapper struct {

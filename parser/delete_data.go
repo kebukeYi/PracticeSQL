@@ -1,6 +1,6 @@
 package parser
 
-import "github.com/kebukeYi/TrainSQL/query"
+import "github.com/kebukeYi/PracticeSQL/query"
 
 type DeleteData struct {
 	tblName string

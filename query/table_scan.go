@@ -1,9 +1,9 @@
 package query
 
 import (
-	fm "github.com/kebukeYi/TrainSQL/file_manager"
-	"github.com/kebukeYi/TrainSQL/record_manager"
-	"github.com/kebukeYi/TrainSQL/tx"
+	fm "github.com/kebukeYi/PracticeSQL/file_manager"
+	"github.com/kebukeYi/PracticeSQL/record_manager"
+	"github.com/kebukeYi/PracticeSQL/tx"
 )
 
 // TableScan 不做筛选,只做遍历,以及修改数据;

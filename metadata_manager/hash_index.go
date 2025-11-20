@@ -2,9 +2,9 @@ package metadata_manager
 
 import (
 	"fmt"
-	"github.com/kebukeYi/TrainSQL/query"
-	rm "github.com/kebukeYi/TrainSQL/record_manager"
-	"github.com/kebukeYi/TrainSQL/tx"
+	"github.com/kebukeYi/PracticeSQL/query"
+	rm "github.com/kebukeYi/PracticeSQL/record_manager"
+	"github.com/kebukeYi/PracticeSQL/tx"
 )
 
 const (

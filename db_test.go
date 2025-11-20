@@ -2,12 +2,12 @@ package simple_db
 
 import (
 	"fmt"
-	"github.com/kebukeYi/TrainSQL/metadata_manager"
-	"github.com/kebukeYi/TrainSQL/parser"
-	"github.com/kebukeYi/TrainSQL/planner"
-	"github.com/kebukeYi/TrainSQL/query"
-	"github.com/kebukeYi/TrainSQL/tx"
-	"github.com/kebukeYi/TrainSQL/util"
+	"github.com/kebukeYi/PracticeSQL/metadata_manager"
+	"github.com/kebukeYi/PracticeSQL/parser"
+	"github.com/kebukeYi/PracticeSQL/planner"
+	"github.com/kebukeYi/PracticeSQL/query"
+	"github.com/kebukeYi/PracticeSQL/tx"
+	"github.com/kebukeYi/PracticeSQL/util"
 	"testing"
 )
 

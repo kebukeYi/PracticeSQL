@@ -1,8 +1,8 @@
 package buffer_manager
 
 import (
-	fmgr "github.com/kebukeYi/TrainSQL/file_manager"
-	log "github.com/kebukeYi/TrainSQL/log_manager"
+	fmgr "github.com/kebukeYi/PracticeSQL/file_manager"
+	log "github.com/kebukeYi/PracticeSQL/log_manager"
 )
 
 // Buffer 将磁盘上的区块数据, 复制一份到内存中, 在内存中加锁crud,最后再进行刷盘;

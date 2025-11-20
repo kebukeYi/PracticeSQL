@@ -1,9 +1,9 @@
 package tx
 
 import (
-	bm "github.com/kebukeYi/TrainSQL/buffer_manager"
-	fm "github.com/kebukeYi/TrainSQL/file_manager"
-	lg "github.com/kebukeYi/TrainSQL/log_manager"
+	bm "github.com/kebukeYi/PracticeSQL/buffer_manager"
+	fm "github.com/kebukeYi/PracticeSQL/file_manager"
+	lg "github.com/kebukeYi/PracticeSQL/log_manager"
 )
 
 type RecoveryManager struct {

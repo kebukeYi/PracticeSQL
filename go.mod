@@ -1,4 +1,4 @@
-module github.com/kebukeYi/TrainSQL
+module github.com/kebukeYi/PracticeSQL
 
 go 1.23.0
 

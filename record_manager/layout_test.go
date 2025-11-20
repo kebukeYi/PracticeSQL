@@ -1,7 +1,7 @@
 package record_manager
 
 import (
-	"github.com/kebukeYi/TrainSQL/tx"
+	"github.com/kebukeYi/PracticeSQL/tx"
 	"github.com/stretchr/testify/require"
 	"testing"
 )

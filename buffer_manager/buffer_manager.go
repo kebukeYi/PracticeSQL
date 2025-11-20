@@ -3,8 +3,8 @@ package buffer_manager
 import (
 	"errors"
 	"fmt"
-	fm "github.com/kebukeYi/TrainSQL/file_manager"
-	lm "github.com/kebukeYi/TrainSQL/log_manager"
+	fm "github.com/kebukeYi/PracticeSQL/file_manager"
+	lm "github.com/kebukeYi/PracticeSQL/log_manager"
 	"sync"
 	"time"
 )

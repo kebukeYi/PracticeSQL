@@ -2,8 +2,8 @@ package tx
 
 import (
 	"fmt"
-	fm "github.com/kebukeYi/TrainSQL/file_manager"
-	lg "github.com/kebukeYi/TrainSQL/log_manager"
+	fm "github.com/kebukeYi/PracticeSQL/file_manager"
+	lg "github.com/kebukeYi/PracticeSQL/log_manager"
 )
 
 /*

@@ -3,11 +3,11 @@ package tx
 import (
 	"encoding/binary"
 	"fmt"
-	fm "github.com/kebukeYi/TrainSQL/file_manager"
-	lm "github.com/kebukeYi/TrainSQL/log_manager"
+	fm "github.com/kebukeYi/PracticeSQL/file_manager"
+	lm "github.com/kebukeYi/PracticeSQL/log_manager"
 	"github.com/stretchr/testify/require"
 
-	"github.com/kebukeYi/TrainSQL/util"
+	"github.com/kebukeYi/PracticeSQL/util"
 	"testing"
 )
 

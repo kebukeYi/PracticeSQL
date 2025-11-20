@@ -1,10 +1,10 @@
 package planner
 
 import (
-	"github.com/kebukeYi/TrainSQL/metadata_manager"
-	"github.com/kebukeYi/TrainSQL/query"
-	"github.com/kebukeYi/TrainSQL/record_manager"
-	"github.com/kebukeYi/TrainSQL/tx"
+	"github.com/kebukeYi/PracticeSQL/metadata_manager"
+	"github.com/kebukeYi/PracticeSQL/query"
+	"github.com/kebukeYi/PracticeSQL/record_manager"
+	"github.com/kebukeYi/PracticeSQL/tx"
 )
 
 type TablePlan struct {

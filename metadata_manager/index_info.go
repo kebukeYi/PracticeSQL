@@ -1,8 +1,8 @@
 package metadata_manager
 
 import (
-	rm "github.com/kebukeYi/TrainSQL/record_manager"
-	"github.com/kebukeYi/TrainSQL/tx"
+	rm "github.com/kebukeYi/PracticeSQL/record_manager"
+	"github.com/kebukeYi/PracticeSQL/tx"
 )
 
 type IndexInfo struct {

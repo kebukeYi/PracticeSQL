@@ -2,8 +2,8 @@ package record_manager
 
 import (
 	"fmt"
-	fm "github.com/kebukeYi/TrainSQL/file_manager"
-	"github.com/kebukeYi/TrainSQL/tx"
+	fm "github.com/kebukeYi/PracticeSQL/file_manager"
+	"github.com/kebukeYi/PracticeSQL/tx"
 )
 
 type SLOT_FLAG int

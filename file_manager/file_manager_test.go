@@ -1,7 +1,7 @@
 package file_manager
 
 import (
-	"github.com/kebukeYi/TrainSQL/util"
+	"github.com/kebukeYi/PracticeSQL/util"
 	"github.com/stretchr/testify/require"
 	"testing"
 )

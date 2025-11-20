@@ -3,7 +3,7 @@ package tx
 import (
 	"errors"
 	"fmt"
-	fm "github.com/kebukeYi/TrainSQL/file_manager"
+	fm "github.com/kebukeYi/PracticeSQL/file_manager"
 	"github.com/stretchr/testify/require"
 	"sync"
 	"testing"

@@ -1,9 +1,9 @@
 package planner
 
 import (
-	"github.com/kebukeYi/TrainSQL/metadata_manager"
-	"github.com/kebukeYi/TrainSQL/parser"
-	"github.com/kebukeYi/TrainSQL/tx"
+	"github.com/kebukeYi/PracticeSQL/metadata_manager"
+	"github.com/kebukeYi/PracticeSQL/parser"
+	"github.com/kebukeYi/PracticeSQL/tx"
 )
 
 type BasicQueryPlanner struct {

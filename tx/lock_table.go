@@ -2,7 +2,7 @@ package tx
 
 import (
 	"errors"
-	fm "github.com/kebukeYi/TrainSQL/file_manager"
+	fm "github.com/kebukeYi/PracticeSQL/file_manager"
 	"sync"
 	"time"
 )

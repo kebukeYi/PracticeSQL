@@ -1,10 +1,10 @@
 package simple_db
 
 import (
-	bm "github.com/kebukeYi/TrainSQL/buffer_manager"
-	fm "github.com/kebukeYi/TrainSQL/file_manager"
-	lm "github.com/kebukeYi/TrainSQL/log_manager"
-	"github.com/kebukeYi/TrainSQL/tx"
+	bm "github.com/kebukeYi/PracticeSQL/buffer_manager"
+	fm "github.com/kebukeYi/PracticeSQL/file_manager"
+	lm "github.com/kebukeYi/PracticeSQL/log_manager"
+	"github.com/kebukeYi/PracticeSQL/tx"
 )
 
 type DB struct {

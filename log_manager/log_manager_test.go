@@ -2,8 +2,8 @@ package log_manager
 
 import (
 	"fmt"
-	fm "github.com/kebukeYi/TrainSQL/file_manager"
-	"github.com/kebukeYi/TrainSQL/util"
+	fm "github.com/kebukeYi/PracticeSQL/file_manager"
+	"github.com/kebukeYi/PracticeSQL/util"
 	"github.com/stretchr/testify/require"
 	"testing"
 )

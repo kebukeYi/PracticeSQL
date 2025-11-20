@@ -1,8 +1,8 @@
 package record_manager
 
 import (
-	"github.com/kebukeYi/TrainSQL/file_manager"
-	"github.com/kebukeYi/TrainSQL/tx"
+	"github.com/kebukeYi/PracticeSQL/file_manager"
+	"github.com/kebukeYi/PracticeSQL/tx"
 )
 
 const (

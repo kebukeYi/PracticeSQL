@@ -2,9 +2,9 @@ package parser
 
 import (
 	"fmt"
-	"github.com/kebukeYi/TrainSQL/lexer"
-	"github.com/kebukeYi/TrainSQL/query"
-	"github.com/kebukeYi/TrainSQL/record_manager"
+	"github.com/kebukeYi/PracticeSQL/lexer"
+	"github.com/kebukeYi/PracticeSQL/query"
+	"github.com/kebukeYi/PracticeSQL/record_manager"
 	"strconv"
 	"strings"
 )
